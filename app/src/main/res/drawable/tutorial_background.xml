@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This shape drawable defines a vertical blue gradient. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!--
+        The <gradient> tag fills the rectangle with a smooth color transition.
+    -->
+    <gradient
+        android:angle="270"
+        android:centerColor="#1976D2"
+        android:endColor="#4FC3F7"
+        android:startColor="#0D47A1"
+        android:type="linear" />
+
+    <!--
+        Details of the gradient:
+        - android:angle="270"      : Makes the gradient flow from top (startColor) to bottom (endColor).
+        - android:startColor       : The color at the top (dark blue).
+        - android:centerColor      : The color in the middle (medium blue).
+        - android:endColor         : The color at the bottom (light blue).
+        - android:type="linear"    : The gradient changes along a straight line.
+    -->
+
+</shape>
